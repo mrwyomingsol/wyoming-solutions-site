@@ -13,17 +13,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (slides.length <= 1) return;
 
-  const prefersReducedMotion =
-    window.matchMedia &&
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
   let currentIndex = slides.findIndex((slide) =>
     slide.classList.contains("is-active")
   );
   if (currentIndex < 0) currentIndex = 0;
 
   let timerId = null;
-  const intervalMs = 5000;
+  const intervalMs = 4500;
 
   function renderSlide(index) {
     currentIndex = (index + slides.length) % slides.length;
@@ -58,7 +54,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function startAutoPlay() {
     stopAutoPlay();
-    if (prefersReducedMotion) return;
     timerId = window.setInterval(nextSlide, intervalMs);
   }
 

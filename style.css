@@ -16,8 +16,9 @@
   --accent-primary-hover: #1e40af;
   --border-subtle: #e2e8f0;
 
-  /* Brand Wordmark Tokens (Soft Yellow + Black, No Gradient) */
+  /* Brand Mark Tokens (Soft Yellow + Black, No Gradient) */
   --logo-bg: #fde68a;
+  --logo-bg-hover: #fcd34d;
   --logo-text: #111111;
   --logo-border: #eab308;
 
@@ -25,8 +26,7 @@
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
-  --transition-fast: 0.2s ease;
-  --transition-slide: 0.6s ease;
+  --transition-slide: 0.5s ease;
 }
 
 *,
@@ -49,12 +49,6 @@ body {
   background-color: var(--bg-page);
 }
 
-img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
 a {
   color: var(--accent-primary);
   text-decoration: none;
@@ -72,7 +66,7 @@ a:hover {
 }
 
 /* =========================================================
-   Top Navigation & Consistent Soft-Yellow Wordmark
+   Header & Brand Mark (WS Soft-Yellow Badge + Wyoming Solutions)
    ========================================================= */
 
 .site-header {
@@ -88,45 +82,68 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  min-height: 72px;
+  min-height: 76px;
 }
 
 .brand-mark {
   display: inline-flex;
-  flex-direction: column;
-  justify-content: center;
-  background-color: var(--logo-bg);
-  color: var(--logo-text);
-  border: 1px solid var(--logo-border);
-  border-radius: var(--radius-sm);
-  padding: 8px 14px;
-  line-height: 1.15;
+  align-items: center;
+  gap: 10px;
   text-decoration: none;
   flex-shrink: 0;
 }
 
 .brand-mark:hover {
   text-decoration: none;
-  background-color: #fcd34d;
 }
 
-.brand-mark__top {
-  font-size: 16px;
+.brand-mark__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background-color: var(--logo-bg);
+  color: var(--logo-text);
+  border: 1.5px solid var(--logo-border);
+  border-radius: var(--radius-sm);
+  font-size: 17px;
   font-weight: 800;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 
-.brand-mark__bottom {
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.01em;
+.brand-mark:hover .brand-mark__badge {
+  background-color: var(--logo-bg-hover);
+}
+
+.brand-mark__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-mark__name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.brand-mark__sub {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.site-footer .brand-mark__name,
+.site-footer .brand-mark__sub {
+  color: var(--text-inverse);
 }
 
 .site-nav {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 22px;
 }
 
 .site-nav a {
@@ -141,7 +158,7 @@ a:hover {
 }
 
 /* =========================================================
-   1. Hero Section (Smooth HTML/CSS/JS Slideshow)
+   1. Hero Section (Smooth Cross-Fade Slideshow)
    ========================================================= */
 
 .hero-section {
@@ -152,24 +169,34 @@ a:hover {
 
 .hero-slideshow {
   position: relative;
-  min-height: 290px;
   border-radius: var(--radius-lg);
   background-color: #1e293b;
   border: 1px solid rgba(255, 255, 255, 0.12);
-  padding: 36px 28px;
+  padding: 36px 28px 24px;
   overflow: hidden;
 }
 
+.hero-slides-stage {
+  position: relative;
+  min-height: 195px;
+}
+
 .hero-slide {
-  display: none;
+  position: absolute;
+  inset: 0;
   opacity: 0;
-  transform: translateY(8px);
-  transition: opacity var(--transition-slide), transform var(--transition-slide);
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(6px);
+  transition: opacity var(--transition-slide), transform var(--transition-slide), visibility var(--transition-slide);
 }
 
 .hero-slide.is-active {
-  display: block;
+  position: relative;
+  inset: auto;
   opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
   transform: translateY(0);
 }
 
@@ -192,8 +219,8 @@ a:hover {
 }
 
 .hero-slide__subtitle {
-  margin: 0 0 22px;
-  max-width: 720px;
+  margin: 0;
+  max-width: 740px;
   color: #cbd5e1;
   font-size: 17px;
 }
@@ -398,16 +425,6 @@ a:hover {
   color: #e2e8f0;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .hero-slide {
-    transition: none;
-  }
-}
-
 @media (max-width: 640px) {
   .header-inner {
     flex-direction: column;
@@ -416,6 +433,6 @@ a:hover {
   }
 
   .hero-slideshow {
-    padding: 24px 18px;
+    padding: 24px 18px 20px;
   }
 }
