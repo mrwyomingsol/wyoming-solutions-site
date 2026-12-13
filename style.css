@@ -1401,3 +1401,158 @@ a:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================================
+   Individual Service Detail Page & Exposed FAQ Blocks
+   ========================================================= */
+
+.service-detail-hero {
+  padding: 56px 0 64px;
+}
+
+.service-hero-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(14, 165, 233, 0.16);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  color: var(--text-inverse);
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.service-overview-section {
+  padding: 48px 0 64px;
+  background-color: var(--bg-page);
+}
+
+.service-detail-breadcrumbs {
+  margin-bottom: 24px;
+}
+
+.service-overview-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.service-overview-copy h2 {
+  margin: 0 0 14px;
+  font-size: 24px;
+  color: var(--text-primary);
+}
+
+.service-overview-copy p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.key-benefits-card {
+  background-color: var(--bg-dark);
+  color: var(--text-inverse);
+  border-radius: var(--radius-md);
+  padding: 24px;
+}
+
+.key-benefits-card h2 {
+  margin: 0 0 16px;
+  font-size: 16px;
+  color: var(--text-inverse);
+}
+
+.key-benefits-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.key-benefits-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #e2e8f0;
+}
+
+.benefit-check {
+  color: var(--accent-link);
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.service-faq-section {
+  padding: 64px 0;
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.service-faq-container {
+  max-width: 820px;
+}
+
+.faq-static-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-static-card {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+}
+
+.faq-static-card h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.faq-static-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.service-ready-cta {
+  background-color: var(--bg-dark);
+  color: var(--text-inverse);
+  padding: 56px 0;
+  text-align: center;
+}
+
+.service-ready-cta__inner {
+  max-width: 620px;
+}
+
+.service-ready-cta h2 {
+  margin: 0 0 10px;
+  font-size: 28px;
+  color: var(--text-inverse);
+}
+
+.service-ready-cta p {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+@media (max-width: 960px) {
+  .service-overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
