@@ -812,3 +812,232 @@ a:hover {
     padding: 20px;
   }
 }
+
+/* =========================================================
+   Privacy Policy Page Styles (Sidebar TOC + Legal Sections)
+   ========================================================= */
+
+.policy-hero {
+  padding: 48px 0 56px;
+}
+
+.policy-breadcrumbs {
+  margin-bottom: 18px;
+  color: #94a3b8;
+}
+
+.policy-breadcrumbs a {
+  color: #cbd5e1;
+}
+
+.policy-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 18px;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.policy-meta-bar a {
+  color: var(--accent-link);
+}
+
+.policy-body-section {
+  padding: 52px 0 72px;
+  background-color: var(--bg-page);
+}
+
+.policy-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.policy-toc__card {
+  position: sticky;
+  top: 96px;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 18px;
+}
+
+.policy-toc__title {
+  margin: 0 0 12px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.policy-toc__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.policy-toc__list li {
+  margin-bottom: 4px;
+}
+
+.policy-toc__list a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.policy-toc__list a:hover {
+  background-color: var(--bg-surface);
+  color: var(--accent-blue-dark);
+}
+
+.toc-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-blue-dark);
+  min-width: 14px;
+}
+
+.policy-content {
+  max-width: 780px;
+}
+
+.policy-intro-box {
+  background-color: #f0f9ff;
+  border-left: 4px solid var(--accent-blue-dark);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 18px 22px;
+  margin-bottom: 36px;
+}
+
+.policy-intro-box p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.policy-intro-box p:last-child {
+  margin-bottom: 0;
+}
+
+.policy-section {
+  padding-top: 8px;
+  margin-bottom: 36px;
+}
+
+.policy-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.policy-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  background-color: var(--bg-dark);
+  color: var(--text-inverse);
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.policy-heading h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.policy-section h3 {
+  margin: 18px 0 6px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.policy-section p {
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  color: var(--text-secondary);
+}
+
+.policy-section ul {
+  margin: 6px 0 14px;
+  padding-left: 20px;
+}
+
+.policy-section li {
+  margin-bottom: 6px;
+  font-size: 14.5px;
+  color: var(--text-secondary);
+}
+
+.policy-callout-dark {
+  margin-top: 16px;
+  padding: 14px 18px;
+  background-color: var(--bg-dark);
+  color: var(--text-inverse);
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+}
+
+.policy-subblock {
+  border-left: 3px solid #cbd5e1;
+  padding-left: 16px;
+  margin: 14px 0;
+}
+
+.policy-contact-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin-top: 14px;
+}
+
+.policy-contact-card__header {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 12px 18px;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.policy-contact-card__body {
+  padding: 16px 18px;
+}
+
+.policy-contact-card__body p {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.policy-contact-card__body p:last-child {
+  margin-bottom: 0;
+}
+
+.policy-cta-wrap {
+  margin-top: 24px;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .policy-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .policy-toc__card {
+    position: static;
+  }
+}
