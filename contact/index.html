@@ -34,7 +34,7 @@
   </header>
 
   <main>
-    <!-- 1. Hero Section -->
+    <!-- Contact Hero -->
     <section class="hero-section" aria-label="Strategy Consultation Overview">
       <div class="container">
         <span class="hero-slide__eyebrow">STRATEGY CONSULTATION</span>
@@ -52,21 +52,9 @@
       </div>
     </section>
 
-    <!-- 2. Breadcrumbs -->
-    <section class="breadcrumbs-section" aria-label="Breadcrumb">
-      <div class="container">
-        <nav class="breadcrumbs">
-          <a href="../index.html">Home</a>
-          <span>/</span>
-          <span>Contact Us</span>
-        </nav>
-      </div>
-    </section>
-
-    <!-- 3 & 5. Reach Us Directly + Request Your Strategy Consultation Form -->
+    <!-- Reach Us Directly + Request Your Strategy Consultation Form -->
     <section id="consultation-form" class="cta-section" aria-label="Direct Contact and Consultation Form">
       <div class="container contact-main-grid">
-        <!-- Left Column: Direct Contact & Next Steps -->
         <aside class="direct-contact-col">
           <span class="section-pill">Direct Contact</span>
           <h2 class="contact-col-title">Reach Us Directly</h2>
@@ -124,7 +112,6 @@
           </div>
         </aside>
 
-        <!-- Right Column: 11-Field Consultation Form -->
         <div class="consultation-form-card">
           <span class="section-pill">No Obligation</span>
           <h2>Request Your Strategy Consultation</h2>
@@ -133,7 +120,6 @@
           </p>
 
           <form id="strategy-consultation-form" method="POST">
-            <!-- Honeypot field for basic spam protection -->
             <input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none;" />
 
             <div class="form-row">
@@ -195,10 +181,10 @@
                 <select id="practiceSize" name="practiceSize">
                   <option value="">Select size</option>
                   <option value="1–10 Employees (Independent Practice)">1–10 Employees (Independent Practice)</option>
-                  <option value="Under $50k / month">Under $50k / month</option>
-                  <option value="$50k – $150k / month">$50k – $150k / month</option>
-                  <option value="$150k – $500k / month">$150k – $500k / month</option>
-                  <option value="$500k+ / month">$500k+ / month</option>
+                  <option value="Under \$50k / month">Under \$50k / month</option>
+                  <option value="\$50k – \$150k / month">\$50k – \$150k / month</option>
+                  <option value="\$150k – \$500k / month">\$150k – \$500k / month</option>
+                  <option value="\$500k+ / month">\$500k+ / month</option>
                 </select>
               </div>
             </div>
@@ -209,181 +195,4 @@
                 <option value="">Select a service</option>
                 <option value="Practice Intelligence™ Suite">Practice Intelligence™ Suite</option>
                 <option value="Practice Audit™ Copilot">Practice Audit™ Copilot</option>
-                <option value="Practice Clarity™ Dashboard">Practice Clarity™ Dashboard</option>
-                <option value="Practice Watchdog™ Alerts">Practice Watchdog™ Alerts</option>
-                <option value="Medical Practice Startup & Payor Enrollment">Medical Practice Startup &amp; Payor Enrollment</option>
-                <option value="Paperless Patient Intake & Digital Onboarding">Paperless Patient Intake &amp; Digital Onboarding</option>
-                <option value="POS Revenue Optimization & Collections">POS Revenue Optimization &amp; Collections</option>
-                <option value="Patient AR Recovery & Denial Management">Patient AR Recovery &amp; Denial Management</option>
-                <option value="Crisis Management & Practice Continuity">Crisis Management &amp; Practice Continuity</option>
-                <option value="EHR Selection & Implementation">EHR Selection &amp; Implementation</option>
-                <option value="Telehealth Expansion & Footprint Growth">Telehealth Expansion &amp; Footprint Growth</option>
-              </select>
-            </div>
-
-            <div class="form-field">
-              <label for="bestTime">BEST TIME TO CONTACT</label>
-              <select id="bestTime" name="bestTime">
-                <option value="">Select a time...</option>
-                <option value="Morning (PT)">Morning (PT)</option>
-                <option value="Midday (PT)">Midday (PT)</option>
-                <option value="Afternoon (PT)">Afternoon (PT)</option>
-              </select>
-            </div>
-
-            <div class="form-field">
-              <label for="challenge">CURRENT OPERATIONAL CHALLENGE</label>
-              <textarea
-                id="challenge"
-                name="challenge"
-                rows="4"
-                placeholder="Describe your current billing challenges, denial rates, cash flow concerns, or operational pain points..."
-              ></textarea>
-            </div>
-
-            <p class="phi-warning">
-              Please do not submit Protected Health Information (PHI) or patient details through this public form.
-            </p>
-
-            <button type="submit" class="btn-submit-blue">Request My Strategy Consultation &rarr;</button>
-            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-            <p class="form-disclaimer">
-              No obligation. By submitting this form, you consent to be contacted regarding your
-              inquiry. <strong>A consultant will respond within 24 hours.</strong>
-            </p>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Frequently Asked Questions -->
-    <section id="faq" class="faq-section" aria-label="Frequently Asked Questions">
-      <div class="container faq-container">
-        <div class="section-header">
-          <span class="section-pill">FAQ</span>
-          <h2 class="page-intro__title">Frequently Asked Questions</h2>
-          <p class="page-intro__lead">
-            Quick answers to the questions we hear most from practice owners and healthcare CFOs.
-          </p>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>How quickly can Wyoming Solutions onboard our practice?</summary>
-            <p>
-              Most practice integrations and workflow audits begin within 48 to 72 hours of
-              initial consultation.
-            </p>
-          </details>
-
-          <details class="faq-item" open>
-            <summary>Where are we located?</summary>
-            <p>
-              Wyoming Solutions LLC is a US-registered entity based in Wyoming, with our corporate
-              governance, legal and tax compliance infrastructure, and core cloud/software stack
-              anchored in the United States. Our day-to-day operational and delivery workflows run
-              through a globally distributed, remote model with authorized personnel and
-              collaborators where applicable—governed by written confidentiality agreements,
-              role-based access controls, and applicable privacy and security standards, without
-              relying on unverified physical regional offices.
-            </p>
-          </details>
-
-          <details class="faq-item" open>
-            <summary>Is there any long-term contractual lock-in?</summary>
-            <p>
-              We offer flexible, transparent agreements with a standard 30-day termination notice —
-              designed to streamline collections without restrictive multi-year lock-ins.
-            </p>
-          </details>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- 6. Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top-grid">
-        <div>
-          <div class="brand-mark">
-            <span class="brand-mark__badge">WS</span>
-            <span class="brand-mark__text">
-              <span class="brand-mark__name">Wyoming</span>
-              <span class="brand-mark__sub">Solutions</span>
-            </span>
-          </div>
-          <p class="footer-tagline">
-            Transforming Healthcare Operations Across America<br />
-            <em>Driven by Accuracy, Powered by Trust.</em>
-          </p>
-          <p class="footer-about">
-            US-registered healthcare revenue cycle management and practice operations consultancy
-            serving clinic owners, physicians, and CFOs nationwide.
-          </p>
-        </div>
-
-        <div>
-          <h4>SERVICES</h4>
-          <ul>
-            <li><a href="../index.html#services">Practice Startup &amp; Enrollment</a></li>
-            <li><a href="../index.html#services">Patient Intake &amp; Onboarding</a></li>
-            <li><a href="../index.html#services">POS Revenue Optimization</a></li>
-            <li><a href="../index.html#services">Patient Financing Solutions</a></li>
-            <li><a href="../index.html#services">Crisis Management</a></li>
-            <li><a href="../index.html#services">AR Recovery</a></li>
-            <li><a href="../index.html#services">Practice Clarity™ Dashboard</a></li>
-            <li><a href="../index.html#services">Practice Audit™ Copilot</a></li>
-            <li><a href="../index.html#services">EHR Implementation</a></li>
-            <li><a href="../index.html#services">Telehealth Expansion</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4>COMPANY</h4>
-          <ul>
-            <li><a href="../index.html#intro">About Us</a></li>
-            <li><a href="../index.html#insights">Blog &amp; Insights</a></li>
-            <li><a href="../index.html#insights">Case Studies</a></li>
-            <li><a href="index.html">Contact</a></li>
-            <li><a href="#consultation-form">Book a Consultation</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4>CONTACT</h4>
-          <p>wyomingsolutions.org</p>
-          <p>
-            <strong>Wyoming Solutions LLC</strong><br />
-            Corporate Headquarters:<br />
-            30 N Gould St, STE R, Sheridan, WY 82801, USA
-          </p>
-          <p>info@wyomingsolutions.org</p>
-          <p>+1 (307) 394-5143</p>
-          <div class="footer-compliance-box">
-            <strong>HIPAA-Aligned Operations</strong>
-            <p>
-              All client engagements are governed by strict US healthcare privacy standards and
-              formal BAAs.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="footer-bottom-bar">
-        <span>
-          &copy; 2026 Wyoming Solutions LLC. All rights reserved. Practice Pulse™ and Practice
-          Intelligence™ are trademarks of Wyoming Solutions LLC.
-        </span>
-        <div class="footer-links">
-          <a href="../privacy-policy/index.html">Privacy Policy</a>
-          <a href="../terms-of-service/index.html">Terms of Service</a>
-          <a href="../hipaa-security-standards/index.html">HIPAA &amp; Security Standards</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="../main.js"></script>
-</body>
-</html>
+                <option value="Practice Clarity™ Dashboard">Practice Clarity™ Dashboard
