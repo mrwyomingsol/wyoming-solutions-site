@@ -1041,3 +1041,49 @@ a:hover {
     position: static;
   }
 }
+
+/* =========================================================
+   HIPAA Compliance Page Cards & Public Form PHI Alert
+   ========================================================= */
+
+.safeguard-card {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  margin: 14px 0;
+}
+
+.safeguard-card h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.safeguard-card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.phi-alert-box {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-left: 4px solid #dc2626;
+  border-radius: var(--radius-sm);
+  padding: 16px 18px;
+  margin: 16px 0;
+}
+
+.phi-alert-box strong {
+  display: block;
+  color: #b91c1c;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.phi-alert-box p {
+  margin: 0;
+  font-size: 14px;
+  color: #7f1d1d;
+}
