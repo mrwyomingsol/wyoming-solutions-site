@@ -1,0 +1,421 @@
+/* =========================================================
+   Wyoming Solutions LLC — Shared Master Stylesheet
+   Layout Flow: Hero -> Breadcrumbs -> Heading/Intro ->
+                Key Points -> CTA -> Footer
+   ========================================================= */
+
+:root {
+  --bg-page: #ffffff;
+  --bg-surface: #f8fafc;
+  --bg-dark: #0f172a;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+  --accent-primary: #1d4ed8;
+  --accent-primary-hover: #1e40af;
+  --border-subtle: #e2e8f0;
+
+  /* Brand Wordmark Tokens (Soft Yellow + Black, No Gradient) */
+  --logo-bg: #fde68a;
+  --logo-text: #111111;
+  --logo-border: #eab308;
+
+  --max-width: 1120px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --transition-fast: 0.2s ease;
+  --transition-slide: 0.6s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--accent-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =========================================================
+   Top Navigation & Consistent Soft-Yellow Wordmark
+   ========================================================= */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--bg-page);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 72px;
+}
+
+.brand-mark {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--logo-bg);
+  color: var(--logo-text);
+  border: 1px solid var(--logo-border);
+  border-radius: var(--radius-sm);
+  padding: 8px 14px;
+  line-height: 1.15;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-mark:hover {
+  text-decoration: none;
+  background-color: #fcd34d;
+}
+
+.brand-mark__top {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.brand-mark__bottom {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.site-nav a {
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.site-nav a:hover {
+  color: var(--accent-primary);
+  text-decoration: none;
+}
+
+/* =========================================================
+   1. Hero Section (Smooth HTML/CSS/JS Slideshow)
+   ========================================================= */
+
+.hero-section {
+  background-color: var(--bg-dark);
+  color: var(--text-inverse);
+  padding: 48px 0;
+}
+
+.hero-slideshow {
+  position: relative;
+  min-height: 290px;
+  border-radius: var(--radius-lg);
+  background-color: #1e293b;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 36px 28px;
+  overflow: hidden;
+}
+
+.hero-slide {
+  display: none;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity var(--transition-slide), transform var(--transition-slide);
+}
+
+.hero-slide.is-active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-slide__eyebrow {
+  display: inline-block;
+  background-color: var(--logo-bg);
+  color: var(--logo-text);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 14px;
+}
+
+.hero-slide__title {
+  margin: 0 0 12px;
+  font-size: clamp(26px, 4vw, 40px);
+  line-height: 1.2;
+  color: var(--text-inverse);
+}
+
+.hero-slide__subtitle {
+  margin: 0 0 22px;
+  max-width: 720px;
+  color: #cbd5e1;
+  font-size: 17px;
+}
+
+.hero-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.hero-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 0;
+  padding: 0;
+  background-color: #64748b;
+  cursor: pointer;
+}
+
+.hero-dot.is-active {
+  width: 24px;
+  background-color: var(--logo-bg);
+}
+
+.hero-arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.hero-arrow-btn {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--text-inverse);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.hero-arrow-btn:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* =========================================================
+   2. Breadcrumbs
+   ========================================================= */
+
+.breadcrumbs-section {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 12px 0;
+}
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.breadcrumbs a {
+  color: var(--text-secondary);
+}
+
+/* =========================================================
+   3. Heading / Intro
+   ========================================================= */
+
+.page-intro-section {
+  padding: 44px 0 20px;
+}
+
+.page-intro__title {
+  margin: 0 0 12px;
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.25;
+}
+
+.page-intro__lead {
+  margin: 0;
+  max-width: 780px;
+  font-size: 17px;
+  color: var(--text-secondary);
+}
+
+/* =========================================================
+   4. Key Points
+   ========================================================= */
+
+.key-points-section {
+  padding: 24px 0 44px;
+}
+
+.key-points-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.key-point-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 22px;
+}
+
+.key-point-card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.key-point-card p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+/* =========================================================
+   5. CTA Section
+   ========================================================= */
+
+.cta-section {
+  padding: 44px 0;
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.cta-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.cta-box h2 {
+  margin: 0 0 6px;
+  font-size: 24px;
+}
+
+.cta-box p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--accent-primary);
+  color: var(--text-inverse);
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  border: 0;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-primary-hover);
+  text-decoration: none;
+}
+
+/* =========================================================
+   6. Footer
+   ========================================================= */
+
+.site-footer {
+  background-color: var(--bg-dark);
+  color: #cbd5e1;
+  padding: 36px 0;
+  font-size: 14px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.footer-links a {
+  color: #e2e8f0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-slide {
+    transition: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 0;
+  }
+
+  .hero-slideshow {
+    padding: 24px 18px;
+  }
+}
