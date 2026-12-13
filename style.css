@@ -1087,3 +1087,177 @@ a:hover {
   font-size: 14px;
   color: #7f1d1d;
 }
+
+/* =========================================================
+   Contact Page Layout & FAQ Accordion Styles
+   ========================================================= */
+
+.contact-main-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.25fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.direct-contact-col {
+  padding-top: 8px;
+}
+
+.contact-col-title {
+  margin: 10px 0 8px;
+  font-size: 28px;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.contact-col-lead {
+  margin: 0 0 20px;
+  font-size: 14.5px;
+  color: var(--text-secondary);
+}
+
+.direct-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.direct-info-card {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+}
+
+.direct-info-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent-blue-dark);
+  margin-bottom: 3px;
+}
+
+.direct-info-card strong {
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.confidential-dark-box {
+  background-color: var(--bg-dark);
+  color: var(--text-inverse);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  margin-bottom: 24px;
+}
+
+.confidential-dark-box strong {
+  display: block;
+  font-size: 14px;
+  color: var(--accent-link);
+  margin-bottom: 4px;
+}
+
+.confidential-dark-box p {
+  margin: 0;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.next-steps-heading {
+  margin: 0 0 12px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.next-steps-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.next-steps-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background-color: #e0f2fe;
+  color: var(--accent-blue-dark);
+  font-size: 12px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.btn-submit-blue {
+  width: 100%;
+  background-color: var(--accent-blue);
+  color: var(--text-inverse);
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 20px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.btn-submit-blue:hover {
+  background-color: var(--accent-blue-dark);
+}
+
+.faq-section {
+  padding: 64px 0;
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.faq-container {
+  max-width: 820px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-item {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  list-style: none;
+}
+
+.faq-item p {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 960px) {
+  .contact-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
